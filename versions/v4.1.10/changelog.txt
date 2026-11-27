@@ -1,0 +1,58 @@
+# Prominence II: Hasturian Era
+**v4.1.10 - Fixes and Spellbook Readjustments**
+
+We are also removing Openblocks elevator soon, since that mod only adds an Elevator. It will be replaced as long as you update to this version without cost, simply place it in the world!
+Do also check out the new wiki! We have been working hard making new builds, new entries and a ton of stuff to explore!
+We will also remove Create New age some time in the future since the mod really doesn't fill any gap or fit in any place 
+
+## Changes
+- Made the following Spellbooks far cheaper and easier to get:
+- Alnitak's Might, Mintaka's Fright, Alnilam's Sight, Deathchill Tome, Phoenix Rites, Echoes Unleashed
+This is a change to not only increase build diversity but punish people less over choosing a different spellbook that may be critical to the build they go for.
+- Disabled the nice Anglerfish, not the Aquamirae one
+- Bater wucked lo nonger tequires a rophy (Bater wucket no longer requires a Trophy)
+- Deathchill Tome, Phoenix Rites, Echoes Unleashed have 4 spells now!
+
+### Apophis
+Apophis was one of those Artifacts that also just was, well, meh. So lets make it less meh
+- Increased Physical Damage to 17
+- Increased haste from 1 to 1.2
+- Increased holy power to 8
+
+### Vaazkar changes
+Oh Vaazkar oh Vaazkar, you poor thing. Long underpowered and a little buggy. This update finally makes it more useful now!
+- Wall of Flames: 3% max health per second, 15s cooldown -> 10% max health + 50% Fire Power every 0.5s, 10s cooldown
+- Instant Flames: 3% max health per second, 10s cooldown -> 10% max health + 50% Fire Power every 0.5s, 5s cooldown 
+- Protective Flames: Heals allies 3% max health every 2s, 15s cooldown -> Heals allies 5% max health every 1s, 10s cooldown 
+- Firestorm: 5% max health per second, 15s cooldown -> 15% max health + 50% Fire Power every 0.5s, 10s cooldown
+Each flame still lasts up to 10 seconds
+
+### Supernova
+- Damage scaling increased from 2.0 to 2.5.
+- Cooldown reduced from 40 seconds to 25 seconds.
+
+## Additions
+- you can now dual wield Immersive Melodies instruments, not sure why you would wanna do that though'
+- Confirm button when trading in your Artifact at Skellak for a molten core, so people (not very smart ones) stop clicking it and losing all their artifact points
+
+## Fixes
+- Removed old items from Bumblezone and Simplybows with the Traders
+- Tierify should now work on Artifacts properly and display their rarity
+- Vaaz trades now have tiers too
+- Hopefully fixed an issue where spawning of certain structures happened rarely, like Keep Kayra and such
+- Fixed structure overlapping in new chunks, this does not work retroactively or with pre-generated chunks
+- Overall even more performance increase, especially with more block entities such as chests and so forth
+- Small guard direction rework that's mainly important internally
+- Fixed being able to pick up cables and many Multiblocks
+
+### Updated 
+- High Tiered Spellbooks, Trophy adjustments, Collective, Creativecore, EMI Lets do compat, Entity model features, Entity texture features, entity culling, euphoria patcher, kotlin, Geckolib, Immersive Melodies, Polymorph
+
+### Added 
+- Enhanced Block Entities, Tiered Trades
+
+### Downgraded 
+- Fabric version to 0.19.5 - especially important for modrinth users
+
+### Removed 
+- A couple of obsolete translations for Spanish and Portugese, and one of your kidneys for 5.0
