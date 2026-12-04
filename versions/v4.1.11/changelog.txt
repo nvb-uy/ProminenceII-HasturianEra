@@ -1,0 +1,82 @@
+# Prominence II: Hasturian Era
+**v4.1.11 - Gems gone, Christmas is here, Tons of improvements**
+
+This update makes Vaaz trading easier for people, as well as add a bunch of QoL stuff around it. Dreadtide is back aswell, this time hopefully for good.
+Large improvements for Invocations, some smaller other readjustments.
+Runes/gems have been disabled! You will no longer be able to socket gems! This mechanic was not as controllable as we wanted it to be, we are working on our own version of this feature - stay tuned for that! We know this is a radical change but we think that the randomness of them, as well as the overall boost it gives to only some classes, isn't healthy for the pack in the slightest. This is also one less vector we have to take into account for balancing which will mean that buffs can be more streamlined in general
+
+Keep in mind this is the last update that has the Openblocks Elevator mod, this does not mean the quartz elevator or any create abomination that plagues your house. 
+We are still looking into removing Create New Age, no ETA on it yet. 
+
+## Changes
+- Re-added Dreadtide after the Simplyswords update broke the compat, back into the Questline too
+- EMI now shows Vaaz trades, where the trader is and makes you able to see if you have the advancement needed, as well as set a gps when you are in Vaaz. We are looking for feedback about this feature.
+- Icarus wings no longer suffer a Armor penalty
+- Changes in World gen so When dungeons arise structures are less rare
+
+- Invocations Rework
+Invocations(Astral for the tiktok kids) has been a bit too weak for the amount of work you have to do, this update fixes that and makes it up there with the other big 3
+
+#### FIRE SPELLS
+- Supernova spell scaling increased from 2 to 3
+- Greater Fireball spell scaling increased from 1.8 to 3.5
+- Combust spell scaling increased from 1.5 to 4
+- Ragnarok spell scaling increased from 1.8 to 4.0
+- Flame Stream spell scaling increased from 0.6 to 2.4
+- Flame Geyser spell scaling increased from 1.5 to 3.0
+- Armageddon spell scaling increased from 1.2 to 3.6
+- Meteor Shrapnel Shot spell scaling increased from 0.2 to 2
+- Disintegrating Ray spell scaling increased from 4 to 12
+- Inflame spell scaling increased from 3 to 4
+- Scorching Agony spell scaling increased from 0.9 to 4
+- Scorching Ray spell scaling increased from 2 to 4
+
+#### ARCANE SPELLS
+- Arcane Nova spell scaling increased from 1 to 2
+- Magic Missile spell scaling increased from 1.6 to 4.8
+- Arcane Launch spell scaling increased from 0.5 to 1.5
+- Time Dilate spell scaling increased from 0.5 to 3
+- Agonizing Blast spell scaling increased from 1.2 to 3.6
+- Overload spell scaling increased from 1.5 to 3.0
+- Eldritch Blast spell scaling increased from 2 to 3
+- Amethyst Burst spell scaling increased from 0.3 to 1.5
+- Ender’s Gaze spell scaling increased from 0.1 to 0.4
+- Snare spell scaling increased from 0.1 to 1
+- Sonic Boom spell scaling increased from 2 to 6
+
+#### FROST SPELLS
+- Ice Barrage spell scaling increased from 1.2 to 2.4
+- Glacial Cascade spell scaling increased from 1.0 to 3.0
+- Glacial Upheaval spell scaling increased from 1.2 to 2.4
+- Deep Chill spell scaling increased from 0.6 to 2.4
+- Frozen Resonance spell scaling increased from 0.4 to 1.0
+- Ice Nova spell scaling increased from 0.9 to 3.0
+- Mass Hypothermia spell scaling increased from 1.0 to 2.0
+- Icestorm spell scaling increased from 0.8 to 3.6
+- Essence Drain spell scaling increased from 1.2 to 4.8
+- Frozen Miasma spell scaling increased from 0.5 to 1.5
+- Frostbite spell scaling increased from 0.9 to 2.7
+- Snowfall spell scaling increased from 0.6 to 3.0
+- Shared Suffering spell scaling increased from 0.6 to 1.8
+
+- Halved Physical Hammers Attack multiplier
+- Lowered physical excess multiplier from 0.2 to 0.15
+
+## Additions
+- Christmas Quest! Yippie! Enjoy!
+- New blueprint item for Building wands and more useful parts
+- New Mangrove Village
+- You can now fly through structures with Just Enough Structures (The thing when you press K)
+
+## Fixes
+- Cultists no longer drop anything and the mod has been replaced with a Fork of one of our Team members
+- Fix dragon base health increasing when it gets loaded repeatedly(This seemingly only happened once lol, poor guy)
+- Fix dragon health not adjusting before the fight starts
+- Fixed a broken recipe that somehow sometimes crashed people
+- Fixed Black bridge no longer working, if you are missing the black bridge you will need to delete the dimension unfortunately
+- Fixed Apophis having too much Attack damage
+
+### Updated Backpack Melodies, Building Wands, Dragonfight, EMF, ETF, Fragmentum, Friends and Foes, Immersive Melodies, Immersive optimization, Integrated API, Integrated Villages, Just enough Structures, Lootintegrations, Optimized Block Entities, Puffish Attributes, Velocity for threckthora, Sollib, Alms Recipe Additions
+### Added When Dungeons arise Unexplored, Dreadtide Restored, Vaaz Trader info(EMI), Invocations Spell Tweaks
+### Replaced RPG Minibosses for a Fork 
+### Removed RPG Minibosses
