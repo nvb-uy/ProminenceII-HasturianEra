@@ -1,0 +1,67 @@
+# Prominence II: Hasturian Era
+**v4.2.0 - Quality of life, New Structures, did i say QoL already?**
+This update rings in the 4.2 times. New structures, Fairer and more comfortable progression for Mages and Archers. Many Quest fixes and changes. Wiki now linked in many places so even more people will blatantly ignore the Questbook and the wiki. This update should have something for everyone. No need to restart your world, everything should still work as it did before. New structures will only appear in new chunks. The world should feel as alive as ever! Build variety for Bards and Forcemaster and its melee cousins should be at an all-time high and we are very excited to see what yall come up with!
+
+## Changes
+- Smite, Looting, Scavenger and Knowledge of the ages now can go on bows, Crossbows 
+- Some of these works with staffs too
+- Chat message for when trades are available has changed
+- Beekeeper can now be found via guards
+
+- Ama'gul now clearly tells you when you hit him, as well flashes and makes a hurt sound, Hellen Keller would notice its him now
+
+- New Performance Setting for low and mid end pcs struggling in Vaaz that lowers/disables the Vaaz gate, roughly gotten 15-30 fps more during testing  "Vaaz Gate Fog" (Video > Effects)
+
+#### Valkyrie set and Thunderwrath
+- Storm Strikes (2 pieces) now calls lightning on your next hit every 4.5 seconds, instead of every 4th hit. Its stun lasts 1 second, up from 0.5.
+- Storm Strikes and Thunderwrath now share a stun cooldown on each enemy. Very fast builds can no longer keep bosses stunned forever.
+- Overall, lightning strikes less often than before, even with slow weapons.
+
+#### Vaaz trade pages in EMI
+- Trade pages were redesigned to fit on screen at every GUI scale.
+- Icons show the advancement or quest a trade needs: green if you have it, red if you don't. A compass button marks the trader's location.
+
+## Additions
+- New Zoom mod by yours truly, use c to zoom, configurable
+
+### New Bard and Forcemaster weapons!
+- 8 new Sidegrade Knuckles to Aeternium and Ruby, some of them likely better than others for different builds, hopefully you find the one you like the most, and if not, great Transmogging targets!
+- 7 New Bard weapons, also Sidegrades, with cool effects!
+All of these are craftable or made in the Smithting table!
+
+### New Structures thanks to Finndog!
+- New Jungle Temple, Desert Temple, Mineshafts, New Nether Fortress, New Ocean Structures as well as paths between, making the world seem more alive and more things to explore!
+- This means Yungs structures have been mostly replaced, for a more refreshing structure set 
+- Also Features more structures in the Nether
+
+Travelers Backpacks:
+- New Anvil Upgrade for the Backpack, breaks like a normal one would
+- New Stonecutter upgrade for the Backpack
+
+- Wiki entries are now linked in the Questbook so that it hopefully leads to less stupid questions
+
+- New Enchant: Ender Trick -> you can hit endermen with bows, shocker!
+- New Enchant: Enchanted Tip -> You can damage Arrow immmune Bosses with this, normal Arrows only deal 66% dmg and tipped only 50%
+
+- You can now buy multiple when trading in Vaaz, 1x, 5x, 10x, 32x and the max amount you can buy
+- These trades will never drop items on the ground, if you cannot pick them up then they wont sell them to you in that amount, no buying 32 sets of armor!
+
+- Added the Infinity Lava Cell
+
+## Fixes
+- Fixed a compatibility issue with WATUT that caused console errors and a visual bug (Thank you Tiviacz!)
+- Fixed the Wiki link in the Questbook
+- Removed a bit of outdated info from the Wiki
+- Fixed a ton of effects existing although they shouldnt, set limit to a few, this is mostly a failsafe for exploits.
+- Fixed long standing issue with the Limestone recipe for Tierify
+- Fixed Gu'mas not appearing again if you died, left or logged out before the fight started, or if he disappeared. Use the Flameborn Stone to return to his arena and he will be there. This also helps players who were already stuck.
+- Fixed a crash in Mythic Challenges when the Cleansing Aura affix threw the Archer's Point Blank effect at a player.
+- Fixed a Memory leak caused by Vaaz trades in EMI.
+- Fixed the Herbalist not having any trades.
+
+### Updated 
+Alm's Recipe Additions, Ad Astra, Ambient Sounds, Amecs, Chat Animations, Cloth Config, Collective, Custom Tooltip API, Drippy Loading Screen, Essential mod, Euphoria Patches, Fabric API, Kotlin lib, Fancy Menu, Fragmentum, Friends & Foes, Immediately Fast, Integrated API, Iris & Oculus Search, JES, Moog's End Structures, Moogs Structure Lib, Mutant Skeleton Armor Tweaks, Moog's Voyager Structures, Not enough animations, Quests and Teams Fixes, S-Lib, Simply Skills Tweaks, Simply Swords Tweaks, Skin Layers 3D, Smart Tooltip Scroll, Travelers Backpacks,  WDA biome Compat
+### Added 
+Effect limiter, Moogs Fortress Reimagined, Moogs Mineshafts, Moogs Nether Structures, Moogs Ocean Structures, Moogs Paths, Moogs Temples Reinmagined, Disable lightning Render, Telescope Zoom by yours truly
+### Removed
+Yungs Desert Temples, Yungs Jungle Temples, Yungs Mineshafts, Yungs Nether Fortresses, and a bunch of obsolete language packs as well as EMI trader info and Tierify for Vaaz
