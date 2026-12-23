@@ -1,0 +1,59 @@
+# Prominence II: Hasturian Era
+**v4.3.0 - Christmas Update**
+Iratus has hit the Arena! Fight him for the Essence of Wrath, he completely replaces the mess Cornelia was. Be prepared though, he is not as easy!
+Advanced Netherite is leaving the pack in about 2-3 updates, New year, new tank progression. It is overly excessive how expensive it is, so this should fix the issue of tank players being disadvantaged once more.
+
+## Changes
+- Removed Rapiers from Simply swords, not the Bard ones!
+- Tank Armor can now be crafted from Netherite instead of Netherite Diamond
+- Smelting in your artifact now gives you 70% of the points back.
+- Artifact challenges should work properly now
+- Fury of a Thousand fists now has a shorter enraging duration and no longer scales with your power
+- Small Options rework, better UI, you can now bind things to multiple keys, like shift + k or whatever you psychos play with
+- Arrows should no longer be consumed, hopefully
+  
+- Removed obsolete Aquamirae Quests, Recipes and so forth
+Recipes
+- Spell books have the same recipes added to the recent datapacks
+- Primordial Essence of the Soul: Ship Graveyard Echo -> Soul (Archon)
+- Primordial Essence of the Unholy: Angler's Fang -> Undead Eye
+- Weaver of the Cosmos armor: Abyssal Amethyst -> Thread of Hope
+Trades
+- Artifact vendor: Flippers now cost 16 Kelp + 2 Diamonds (was 1 Fin + 2 Diamonds)
+- Transmogging vendor: no longer sells Abyssal Amethyst
+Removed
+- Captain Cornelia as a mythic boss
+- Dagger of Greed from the dagger weapon tag
+
+## Additions
+- New boss: Iratus the Red
+  I don't want to spoil too much here but you will realize that there is beings in this world that may or may not be able to fold you like a lawn chair and then beat your friend to death with you. Obtain his axe and an essence of wrath when beating him, works with parties aswell.
+  Make sure to record your first reaction to him! Our team is very interested in your screams! Use the showcase channel! His item can be bought from Skellak.
+  
+- Added MCDA's Hero's Armor to the list of armors that allow Energize, Amp Spell and Spell volatility
+- New tool belt! Craftable item to put on your Belt, duh, adds up to 9 more slots for your tools and such, wow who would have thought???
+- Added a bunch more Tips to the loading screen, you won't read them, hell you wont even read this, i could write anything here and you wouldn't even see it, like i could just spoil the next boss if i wanted to and someone in 5 months will ask when that boss is coming
+
+### Lootr changes
+- Lootr chests now refresh in select dimensions. This change is largely important so people don't have to explore thousands of blocks away to find similar dungeons. Refresh time subject to change. If you have feedback for this, let us know!
+- timer is displayed in Chests. Timer starts once you open the chest, any loot inside will be wiped upon refreshing, so don't store your things in them.
+- Total of 6 Real life days for Minecells dimensions
+- 8 Real life days for the End
+- 8 Real life days for the Nether
+- 6 Real life days for the Overworld
+
+## Fixes
+- Fixed loot tables showing weirdly in emi via Just Enough Structures
+- Performance fixes for JES aswell
+- Fixed a couple of very rare crashes
+- Fixed tags for new bard and Forcemaster weapons
+- Enchanting table should no longer give more Enchants than possible
+- New button to the bottom left for JES
+- Tons of smaller fixes for other mods
+
+### Updated 
+EMF, Effect Limiter, ETF, JES, Optimized Block Entities, Ping Wheel, Structure Essentials, Bard Spell Tweaks, Spell Enchants for all, Ambient Sounds, Creativecore, Cupboard, Euphoria Patcher, Friends and Foes, Pingwheel, Soulmaster, Structureessentials, Travelers backpacks, Zenith Attributes
+### Added 
+Enchanting Limiter, Sodium Dynamic Lights, Travelers Tool belt, Lootr additions
+### Removed 
+Aquamirae, Vitality fix, Fragmentum, Obscure API, Echo Tweaks for Aquamirae, Badpackets, Jamlib, Lamb Dynamic Lights, Libz, Projectile Damage, Sodium options, Sollib, Sortilege, Thermoo, Artifact protection
