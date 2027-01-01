@@ -1,0 +1,34 @@
+# Prominence II: Hasturian Era
+**v4.3.1 - Small fixes**
+
+This update cleans some stuff up, fixes some performance issues that have been persistent in the pack and prepares for future updates. Happy new Years btw!
+Whilst this update is not critical, it should still improve Performance by a quite a substantial amount. Will this make your IBM Personal Computer model 5150 run this at 1000 fps? No, PC prices cannot be that bad bro...
+
+## Changes
+- Lootr should now also refresh in Singleplayer if you leave the world
+- Disabled Enigma Resonator, Reckless and Fire Trail
+- Some Mariums Bosses now can be hit with Enchanted Tip
+  
+## Additions
+- Added an invisible Quest for the Vine Rune, so the advancement gets received even if your friend does the boss and you're too lazy to do it yourself and he drops you the rune.
+- Worry not, we got something bloody in the works...
+
+## Fixes
+- The game no longer crashes when the Magus loses its target in the middle of an attack, for example when you switch to creative
+- Hitting with an item that has no spells while under Spellstrike no longer throws an error that cuts the hit short
+- Deathchill no longer freezes a burning player, which played the extinguish sound every tick
+- Defiance no longer takes extra health on hits below 1 damage
+- A Hexblade scout follows the player it came for, instead of any Hexed player nearby
+- Hexblade scouts no longer spawn buried in rock
+- Fixed Witch oven does not sort fuel and jars correctly from hopper inputs
+- Fixed an issue with a stupid oak tree that broke anything underneath, thank you swampier swamps
+- Small Performance overhaul of Tooltips and such.
+
+### Updated 
+Distraction Free Recipes, Despawn Tweaks, TxniLib, Sodium Options API, Olive's Immersive Lanterns, S-Lib, Custom Tooltip API, Better End, Botania, Chat Heads, Enchanted, FTB quest translation, Immediately fast, Immersive lanterns, Lootr Additions, Vanilla enchants expanded, Smart Tooltip Scroll 
+
+### Added 
+Spellblades & Such Tweaks
+
+### Removed 
+Fragmentum, Obscure API, Immersive Messages, Highlighter, Iceberg, Item Borders, Legendary tooltips, Trav bp x Legendary Tooltips fix, Prism, PVelocity, Sodium Extras
