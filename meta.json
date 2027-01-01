@@ -861,6 +861,17 @@
           }
       },
       "updateType": "minor"
+    },
+    {
+      "id": "v4.3.1",
+      "releasedAt": 1798806044158,
+      "promotions": {
+          "downloads": {
+              "modrinth": "https://modrinth.com/modpack/prominence-2-fabric/version/g16kPoAj",
+              "curseforge": "https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era/files/10742782"
+          }
+      },
+      "updateType": "minor"
     }
   ]
 }
